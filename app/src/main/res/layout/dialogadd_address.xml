@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:fillViewport="true"
+    android:background="@color/white"
+    tools:context=".AddressDialog">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/addaddress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Address"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/txhouse"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add address with House No. &amp; Floor"
+            android:textColor="@color/gray"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etHouseFloor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint=""
+            android:background="@color/cream"
+            android:padding="10dp"
+            android:inputType="text"/>
+
+        <TextView
+            android:id="@+id/txbuilding"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Building &amp; Block No. (Optional)"
+            android:textColor="@color/gray"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etBuilding"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint=""
+            android:background="@color/cream"
+            android:padding="10dp"
+            android:inputType="text" />
+
+        <TextView
+            android:id="@+id/txland"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Landmark &amp; Area Name (Optional)"
+            android:textColor="@color/gray"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etLandmark"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint=""
+            android:background="@color/cream"
+            android:padding="10dp"
+            android:inputType="text"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Address Label"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="20dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="10dp">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnHome"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Home"
+                android:textStyle="bold"
+                android:background="@drawable/bg_round"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnWork"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="Work"
+                android:textStyle="bold"
+                android:background="@drawable/bg_round"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnOther"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="Other"
+                android:textStyle="bold"
+                android:background="@drawable/bg_round"/>
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/etLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Label"
+            android:background="@drawable/bg_round"
+            android:padding="10dp"
+            android:inputType="text"
+            android:layout_marginTop="15dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:text="Add Address Change"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:id="@+id/btnchangeadd"
+        android:background="@drawable/bg_round"
+        android:backgroundTint="@color/pink"
+        android:layout_marginTop="150dp">
+
+
+    </androidx.appcompat.widget.AppCompatButton>
+
+    </LinearLayout>
+
+
+
+</ScrollView>
+

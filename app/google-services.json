@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "557942004403",
+    "project_id": "zeptoo-8fae7",
+    "storage_bucket": "zeptoo-8fae7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:557942004403:android:1e71cfea80d4f7bfe0aec6",
+        "android_client_info": {
+          "package_name": "com.example.zeptoo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBr58xwe-91J1A8gjGMyyGXAHBeZSxwbJs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
